@@ -1,0 +1,238 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\RegistrationSystem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|solutionrelative:RegistrationSystem\\RegistrationSystem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\RegistrationManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|solutionrelative:RegistrationSystem\\RegistrationManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\MathCourse.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|solutionrelative:RegistrationSystem\\MathCourse.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\RegistrationManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|solutionrelative:RegistrationSystem\\RegistrationManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\ProgrammingCourse.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|solutionrelative:RegistrationSystem\\ProgrammingCourse.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\Student.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|solutionrelative:RegistrationSystem\\Student.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\Student.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|solutionrelative:RegistrationSystem\\Student.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\MathCourse.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|solutionrelative:RegistrationSystem\\MathCourse.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\ProgrammingCourse.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|solutionrelative:RegistrationSystem\\ProgrammingCourse.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\EnglishCourse.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|solutionrelative:RegistrationSystem\\EnglishCourse.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\EnglishCourse.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|solutionrelative:RegistrationSystem\\EnglishCourse.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\Person.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|solutionrelative:RegistrationSystem\\Person.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\Course.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{681CE322-9AFF-4BB4-8443-D808B7A0E44F}|RegistrationSystem\\RegistrationSystem.vcxproj|solutionrelative:RegistrationSystem\\Course.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 323,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student.h",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\Student.h",
+              "RelativeDocumentMoniker": "RegistrationSystem\\Student.h",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\Student.h",
+              "RelativeToolTip": "RegistrationSystem\\Student.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-18T05:50:57.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EnglishCourse.h",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\EnglishCourse.h",
+              "RelativeDocumentMoniker": "RegistrationSystem\\EnglishCourse.h",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\EnglishCourse.h",
+              "RelativeToolTip": "RegistrationSystem\\EnglishCourse.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-17T21:18:41.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Person.h",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\Person.h",
+              "RelativeDocumentMoniker": "RegistrationSystem\\Person.h",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\Person.h",
+              "RelativeToolTip": "RegistrationSystem\\Person.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-17T20:22:19.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MathCourse.h",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\MathCourse.h",
+              "RelativeDocumentMoniker": "RegistrationSystem\\MathCourse.h",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\MathCourse.h",
+              "RelativeToolTip": "RegistrationSystem\\MathCourse.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-17T20:41:40.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegistrationManager.h",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\RegistrationManager.h",
+              "RelativeDocumentMoniker": "RegistrationSystem\\RegistrationManager.h",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\RegistrationManager.h",
+              "RelativeToolTip": "RegistrationSystem\\RegistrationManager.h",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwCAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-18T12:48:31.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProgrammingCourse.h",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\ProgrammingCourse.h",
+              "RelativeDocumentMoniker": "RegistrationSystem\\ProgrammingCourse.h",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\ProgrammingCourse.h",
+              "RelativeToolTip": "RegistrationSystem\\ProgrammingCourse.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-17T21:14:26.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Course.h",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\Course.h",
+              "RelativeDocumentMoniker": "RegistrationSystem\\Course.h",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\Course.h",
+              "RelativeToolTip": "RegistrationSystem\\Course.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-17T18:35:57.23Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 323,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegistrationManager.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\RegistrationManager.cpp",
+              "RelativeDocumentMoniker": "RegistrationSystem\\RegistrationManager.cpp",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\RegistrationManager.cpp",
+              "RelativeToolTip": "RegistrationSystem\\RegistrationManager.cpp",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwDkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-18T12:50:16.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegistrationSystem.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\RegistrationSystem.cpp",
+              "RelativeDocumentMoniker": "RegistrationSystem\\RegistrationSystem.cpp",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\RegistrationSystem.cpp",
+              "RelativeToolTip": "RegistrationSystem\\RegistrationSystem.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-17T18:11:18.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProgrammingCourse.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\ProgrammingCourse.cpp",
+              "RelativeDocumentMoniker": "RegistrationSystem\\ProgrammingCourse.cpp",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\ProgrammingCourse.cpp",
+              "RelativeToolTip": "RegistrationSystem\\ProgrammingCourse.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-17T21:15:15.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MathCourse.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\MathCourse.cpp",
+              "RelativeDocumentMoniker": "RegistrationSystem\\MathCourse.cpp",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\MathCourse.cpp",
+              "RelativeToolTip": "RegistrationSystem\\MathCourse.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-17T21:06:10.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\Student.cpp",
+              "RelativeDocumentMoniker": "RegistrationSystem\\Student.cpp",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\Student.cpp",
+              "RelativeToolTip": "RegistrationSystem\\Student.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-18T06:05:44.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EnglishCourse.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\EnglishCourse.cpp",
+              "RelativeDocumentMoniker": "RegistrationSystem\\EnglishCourse.cpp",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\RegistrationSystem\\RegistrationSystem\\EnglishCourse.cpp",
+              "RelativeToolTip": "RegistrationSystem\\EnglishCourse.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-17T21:21:00.315Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
